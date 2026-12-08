@@ -31,12 +31,12 @@
 		<dc:title id="title">The Sorrows of Young Werther</dc:title>
 		<meta property="file-as" refines="#title">Sorrows of Young Werther, The</meta>
 		<dc:subject id="subject-1">Germany--Social life and customs--Fiction</dc:subject>
-		<dc:subject id="subject-2">Unrequited love--Fiction</dc:subject>
-		<dc:subject id="subject-3">Young men--Germany--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008115203</meta>
+		<dc:subject id="subject-2">Unrequited love--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2010117503</meta>
+		<dc:subject id="subject-3">Young men--Germany--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
